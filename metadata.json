@@ -1,0 +1,6 @@
+{
+  "name": "চাল পাঠাও",
+  "description": "চাল পাঠাও - প্রিমিয়াম চাল এবং অর্গানিক পণ্যের ই-কমার্স শপ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
